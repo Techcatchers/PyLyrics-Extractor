@@ -75,6 +75,10 @@ We will be more than happy to review your Pull Requests. So go for it and contri
 
 If your Pull Request is accepted, you will surely get credits here.
 
+## Author
+
+Created by [Rishabh Agrawal](https://techcatchers.github.io/), a senior backend and applied AI engineer. You'll find my other projects and articles in [my portfolio](https://techcatchers.github.io/).
+
 ## Contributors
 
 * [Rishabh Agrawal](https://github.com/Techcatchers)
